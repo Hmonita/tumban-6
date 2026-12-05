@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cewb-game
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: MAX_PLAYERS
+        value: "30"
+      - key: SERVER_NAME
+        value: Render-1
